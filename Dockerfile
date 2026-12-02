@@ -18,4 +18,4 @@ RUN --mount=type=secret,id=github_token \
 
 FROM hsldevcom/infodevops-docker-base-images:1.1.1-25-java-jre
 COPY --from=build /usr/app/target/transitdata-omm-alert-source-jar-with-dependencies.jar /usr/app/transitdata-omm-alert-source.jar
-ENTRYPOINT ["java", "-XX:InitialRAMPercentage=10.0", "-XX:MaxRAMPercentage=95.0", "-jar", "/usr/app/transitdata-omm-alert-source.jar"]
+ENTRYPOINT ["java", "-XX:InitialRAMPercentage=10.0", "-XX:MaxRAMPercentage=75.0", "-jar", "/usr/app/transitdata-omm-alert-source.jar"]
